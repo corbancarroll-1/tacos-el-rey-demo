@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs><path id="c" d="M110 110 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0"/></defs>
+  <circle cx="110" cy="110" r="105" fill="#c8261d"/>
+  <text font-family="Unbounded, sans-serif" font-weight="800" font-size="17" fill="#ffbe1a" letter-spacing="3"><textPath href="#c">TACOS · TORTAS · DESAYUNO · GEORGETOWN TX ·</textPath></text>
+  <path d="M72 100l15 12 23-30 23 30 15-12-7 40H79z" fill="#ffbe1a"/>
+</svg>

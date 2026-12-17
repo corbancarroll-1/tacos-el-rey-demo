@@ -12,10 +12,11 @@ Google shows "Add website": no menu, prices or hours of its own, so customers re
 ## What's real vs. guessed
 | Item | Source |
 |---|---|
-| Name, address, phone, 4.7★ / 34 Google reviews, no website | Google Maps (Dec 2026) |
-| Menu items and prices | **Placeholder**: typical taqueria menu, confirm with the shop |
-| Hours (Mon–Sat 8–8, Sun 9–3) | **Guess**: confirm |
-| Photos | **Illustrated slots**: replace with real photos |
+| Name, address, phone, 4.7★ / 34 reviews, inside University Food Xpress, no website | Google Maps (Dec 2026) |
+| Hours: Mon–Fri 6–3, Sat 6–2, Sun 7–2 | Google Maps. **Menu board says Sat until 3: confirm** |
+| Full menu, plate prices, $3.50 breakfast tacos, specials (alambre, mini tacos, California burrito…) | The shop's own menu board + specials whiteboard (Google Maps photos) |
+| Lunch taco prices | **Not posted**: site says "Ask" |
+| Photos | Customer photos on Google Maps |
 
 Look: Unbounded + Rethink Sans, royal blue / marigold / bone, crown motif.
 
@@ -27,6 +28,6 @@ Look: Unbounded + Rethink Sans, royal blue / marigold / bone, crown motif.
 - Live open/closed status in Central Time from `data/hours.json`: the owner edits one file.
 
 ## Before going live
-- Replace illustrated photo slots with the business's own photos (Google Maps / Facebook / Instagram).
+- Photos are customer/owner shots from Google Maps: swap for the business's own before launch.
 - Confirm everything marked Guess / Confirm / Demo on the page.
 - Wire any form to a real endpoint and add its host to `connect-src` / `form-action`.

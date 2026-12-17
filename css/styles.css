@@ -171,3 +171,11 @@ html[data-lang="es"] .hours-table tr.is-today th::after { content: " · hoy"; }
   .lang-btn { padding: .45rem .8rem; font-size: .9rem; }
 }
 @media (prefers-reduced-motion: reduce) { .badge, .ticker-track { animation: none; } .ticker-btn { display: none; } }
+.price-ask { font-family: var(--text); font-size: .85rem; font-weight: 700; color: #c9cbe0; text-transform: uppercase; letter-spacing: .08em; }
+.blessed { margin-top: .75rem; font-style: italic; color: var(--chile); font-weight: 600; }
+.gallery { padding-bottom: clamp(3rem, 7vw, 5rem); }
+.gallery-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1rem; }
+.gallery figure img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 1.25rem; border: 3px solid var(--ink); }
+.gallery .g-wide img { aspect-ratio: auto; }
+.credit { margin-top: .75rem; font-size: .85rem; }
+@media (max-width: 900px) { .gallery-grid { grid-template-columns: 1fr 1fr; } .g-wide { grid-column: 1 / -1; } }
